@@ -1,5 +1,5 @@
 (function(){
-  var d=document.documentElement,K={lang:"tl-lang",theme:"tl-theme",seen:"tl-notice"};
+  var d=document.documentElement,K={lang:"tl-lang2",theme:"tl-theme",seen:"tl-notice"};
   function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
   function setLang(l){
@@ -13,7 +13,7 @@
     var b=document.getElementById("theme");
     if(b){b.setAttribute("aria-pressed",String(t==="light"));b.textContent=t==="light"?"\u263E":"\u2600";}
   }
-  setLang(get(K.lang)||"fr");
+  setLang(get(K.lang)||"en");
   setTheme(get(K.theme)||"dark");
   document.querySelectorAll("[data-setlang]").forEach(function(b){
     b.addEventListener("click",function(){setLang(b.dataset.setlang)});
